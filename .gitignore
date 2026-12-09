@@ -1,0 +1,27 @@
+# Entorno virtual
+env/
+venv/
+ENV/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Modelos entrenados y datasets grandes
+weights/*.h5
+Dataset/*
+!Dataset/
+!Dataset/README.md
+data/
+
+# Resultados generados localmente
+PredictResults/*.png
+*.log
+*.tmp
+
+# Configuración de editores y del sistema
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
